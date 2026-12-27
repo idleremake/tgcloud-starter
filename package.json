@@ -1,0 +1,35 @@
+{
+  "name": "tgcloud-starter",
+  "version": "1.0.0",
+  "description": "Zero-bloat MIT starter kit and helper library for Telegram Serverless (tgcloud) and Bot API 10.5.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "telegram",
+    "telegram-bot",
+    "tgcloud",
+    "telegram-serverless",
+    "bot-api",
+    "bot-api-10.5",
+    "rich-messages",
+    "ephemeral-messages"
+  ],
+  "scripts": {
+    "test": "node --import ./tests/register.mjs --test tests/kit.test.js",
+    "deploy": "tgcloud push",
+    "status": "tgcloud status",
+    "push": "tgcloud push"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "^0.3.0"
+  },
+  "author": "Ishant",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/idleremake/tgcloud-starter.git"
+  }
+}
