@@ -1,0 +1,5 @@
+{
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json"
+  // Bot-only starter: no Mini App "static" block and no cron "schedules".
+  // Add either when you need them — see https://core.telegram.org/bots/serverless
+}
